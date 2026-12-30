@@ -4,7 +4,7 @@
 
 Aplicación para Android creada por **Martin28_tech**. Muestra cómo va el teléfono mientras juegas y permite ajustarlo a tu gusto desde un solo lugar. Funciona con root o sin root.
 
-[Descargar Nítido 1.1 (APK)](https://github.com/martin28jb-bit/nitido/raw/main/Nitido-1.1.apk)
+[Descargar Nítido 1.1 (APK)](https://github.com/martin28jb-bit/nitido/raw/main/Nitido-1.1.apk) · [Ver el video](https://youtu.be/CtrZJ5Ac1pA)
 
 ## Qué hace
 
